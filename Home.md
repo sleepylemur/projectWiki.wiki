@@ -1,1 +1,1 @@
-Welcome to the projectWiki wiki!
+Welcome to the projectWiki wiki! This is a wiki project about making wikis. wiki!
